@@ -1,0 +1,34 @@
+flynd/
+├─ app/
+│  └─ page.tsx
+├─ package.json
+├─ tailwind.config.js
+├─ postcss.config.js
+└─ globals.css
+export default function Page() {
+  return (
+    <main className="flex min-h-screen items-center justify-center bg-darkblue text-white">
+      <h1 className="text-4xl font-bold">Velkommen til Flynd!</h1>
+      <p className="mt-4 text-lg">AI-powered fly deals direkte til dig!</p>
+    </main>
+  );
+}
+{
+  "name": "flynd",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^13.5.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.3.0",
+    "postcss": "^8.4.0",
+    "autoprefixer": "^10.4.0"
+  }
+}
